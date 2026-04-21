@@ -1,7 +1,7 @@
 import React from 'react';
-import { Globe, Linkedin, MessageCircle, Code, ExternalLink } from 'lucide-react';
+import { Globe, Linkedin as LinkedinIcon, MessageCircle, Code, ExternalLink } from 'lucide-react';
 
-const LinkButton = ({ href, icon, title, subtitle }) => (
+const LinkButton = ({ href, icon: Icon, title, subtitle }) => (
   <a 
     href={href} 
     target="_blank" 
@@ -9,7 +9,7 @@ const LinkButton = ({ href, icon, title, subtitle }) => (
     className="group relative w-full p-4 mb-4 flex items-center bg-zinc-900/50 border border-zinc-800 rounded-xl transition-all duration-300 hover:border-neon-cyan/50 hover:bg-zinc-800/80 active:scale-95"
   >
     <div className="p-3 bg-zinc-800 rounded-lg group-hover:bg-neon-cyan/10 group-hover:text-neon-cyan transition-colors">
-      <icon size={24} />
+      <Icon size={24} />
     </div>
     <div className="ml-4 text-left">
       <h3 className="text-white font-medium text-lg">{title}</h3>
@@ -56,7 +56,7 @@ export default function App() {
         />
         <LinkButton 
           href="https://www.linkedin.com/in/andreszs4" 
-          icon={Linkedin} 
+          icon={LinkedinIcon} 
           title="LinkedIn Profesional" 
           subtitle="Conecta con mi trayectoria"
         />
