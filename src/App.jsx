@@ -1,5 +1,5 @@
 import React from 'react';
-import { Globe, Linkedin as LinkedinIcon, MessageCircle, Code, ExternalLink } from 'lucide-react';
+import { Globe, LinkedIn as LinkedInIcon, MessageCircle, Code, ExternalLink } from 'lucide-react';
 
 const LinkButton = ({ href, icon: Icon, title, subtitle }) => (
   <a 
@@ -56,7 +56,7 @@ export default function App() {
         />
         <LinkButton 
           href="https://www.linkedin.com/in/andreszs4" 
-          icon={LinkedinIcon} 
+          icon={LinkedInIcon} 
           title="LinkedIn Profesional" 
           subtitle="Conecta con mi trayectoria"
         />
